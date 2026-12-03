@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+.vercel
+.preview
+test-results
+playwright-report
+*.tsbuildinfo
+*.pdf
+!public/*.pdf
+.next-container

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.preview
+.agents
+.codex
+.aws
+test-results
+playwright-report
+*.tsbuildinfo
+Profile.pdf
+Parth_Belwal*.pdf
