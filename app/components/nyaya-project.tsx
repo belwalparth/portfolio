@@ -32,7 +32,7 @@ export function NyayaProject() {
 
     <div className="nyaya-problem"><span className="eyebrow">MY STARTING POINT</span><h3>The hard part is connecting a person’s question<br/>to evidence they can inspect.</h3><p>I started with a bounded consumer-rights corpus. That gave me a concrete way to examine each step: how documents are split, whether retrieval finds the relevant sections, and what the assistant does when the evidence falls short.</p></div>
 
-    <div className="nyaya-pipeline" aria-label="How Nyaya turns a question into a sourced response">
+    <div className="nyaya-pipeline" role="group" aria-label="How Nyaya turns a question into a sourced response">
       <div><span>PREPARE</span><h3>Official PDFs</h3><p>Sections, parent–child passages and source metadata.</p></div>
       <div><span>RETRIEVE</span><h3>Relevant evidence</h3><p>Embeddings and pgvector search, with complete parent context.</p></div>
       <div><span>RESPOND</span><h3>Sources or uncertainty</h3><p>A cited answer, a clarification, or insufficient evidence.</p></div>
