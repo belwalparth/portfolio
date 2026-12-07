@@ -3,9 +3,10 @@ import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 
 const sources = [
   { file: 'Profile.pdf', destination: 'public/Parth-Belwal-Profile.pdf' },
-  { file: process.argv[2] || 'Parth_Belwal (3).pdf', destination: 'public/Parth-Belwal-Resume.pdf' },
+  { file: process.argv[2] || 'Parth_Belwal_AI.pdf', destination: 'public/Parth-Belwal-Resume.pdf' },
 ];
 const extracted = [];
+const projectUpdates = JSON.parse(await readFile('lib/project-updates.json', 'utf8'));
 for (const source of sources) {
   const task = getDocument({ data: new Uint8Array(await readFile(source.file)), useSystemFonts: true });
   const document = await task.promise;
@@ -24,7 +25,7 @@ for (const source of sources) {
 }
 await writeFile('lib/career-profile.json', JSON.stringify({
   source: 'LinkedIn profile and resume',
-  text: extracted.map(item => `SOURCE: ${item.source}\n${item.text}\nLinks: ${item.links.join('\n')}`).join('\n\n') + '\n\nPortfolio update: Nyaya AI is the flagship project, an in-progress Indian consumer-rights legal awareness RAG assistant with a published web interface. Use the latest resume for its implemented approach and safeguards. Do not claim comprehensive legal coverage, independent legal review, or measured user impact.',
+  text: extracted.map(item => `SOURCE: ${item.source}\n${item.text}\nLinks: ${item.links.join('\n')}`).join('\n\n') + '\n\n' + projectUpdates.nyaya,
 }, null, 2) + '\n');
 for (const source of sources) await copyFile(source.file, source.destination);
 console.log('Synced LinkedIn profile, resume, embedded links, and both downloadable PDFs.');

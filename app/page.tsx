@@ -8,11 +8,11 @@ import { NyayaProject } from './components/nyaya-project';
 const skills = [
   { title: 'Languages', icon: Code2, items: ['Python', 'TypeScript', 'SQL', 'Java', 'C++'] },
   { title: 'Full-stack development', icon: Layers, items: ['Next.js', 'FastAPI', 'REST APIs', 'Pydantic', 'PostgreSQL'] },
-  { title: 'Machine learning & data', icon: Cpu, items: ['Pandas', 'NumPy', 'Scikit-learn', 'PyTorch', 'Logistic Regression', 'Random Forest', 'Model evaluation'] },
-  { title: 'LLMs & applied AI', icon: Terminal, items: ['LLM APIs', 'Prompt engineering', 'Structured outputs'] },
-  { title: 'Retrieval & AI topics', icon: Search, items: ['RAG', 'Embeddings', 'Semantic search', 'Vector retrieval', 'pgvector', 'LLM evaluation'] },
+  { title: 'Machine learning & data', icon: Cpu, items: ['Pandas', 'NumPy', 'Scikit-learn', 'PyTorch', 'Classification', 'Precision', 'Recall', 'F1'] },
+  { title: 'LLMs & applied AI', icon: Terminal, items: ['LLM APIs', 'Prompt engineering', 'Structured outputs', 'Tool calling', 'Context engineering', 'LLM evaluation'] },
+  { title: 'Retrieval & AI topics', icon: Search, items: ['RAG', 'Embeddings', 'Chunking', 'Semantic search', 'Vector retrieval', 'pgvector', 'Citations'] },
   { title: 'Deployment & databases', icon: Database, items: ['Docker', 'Vercel', 'Neon', 'Git', 'DBMS'] },
-  { title: 'Testing & developer tools', icon: FlaskConical, items: ['Pytest', 'Vitest', 'Playwright', 'Claude Code', 'MCP'] },
+  { title: 'Testing & developer tools', icon: FlaskConical, items: ['Pytest', 'Vitest', 'Playwright', 'Claude Code', 'MCP', 'GitHub'] },
   { title: 'Computer science', icon: BookOpen, items: ['Data structures & algorithms', 'Object-oriented programming'] },
 ];
 
@@ -23,7 +23,7 @@ export default function Home() {
     <main id="main">
       <section className="hero container" aria-labelledby="intro-title">
         <div className="hero-meta"><span className="eyebrow">PARTH BELWAL</span><span className="location"><MapPin size={14}/> Nainital, India</span></div>
-        <div className="hero-content"><div><p className="hero-kicker">ENGINEERING · SOFTWARE · APPLIED AI</p><h1 id="intro-title">Building AI.<br/><em>Starting with the problem.</em></h1><p className="hero-description">I’m Parth, a BITS Pilani graduate building applied AI and full-stack software. My flagship project, Nyaya AI, explores how to make Indian consumer-rights information easier to find, understand, and verify.</p><div className="hero-actions"><a className="button primary" href="#nyaya">Explore my flagship project</a><a className="button secondary" href={profile.resume} download><Download size={16}/> Resume</a><a className="icon-link" href={profile.github} target="_blank" rel="noreferrer" aria-label="Parth on GitHub"><Github size={21}/></a></div></div>
+        <div className="hero-content"><div><p className="hero-kicker">ENGINEERING · SOFTWARE · APPLIED AI</p><h1 id="intro-title">Building AI.<br/><em>Starting with the problem.</em></h1><p className="hero-description">I’m Parth, a BITS Pilani graduate building applied AI and full-stack software. My flagship project, Nyaya AI, makes Indian legal information easier to explore across six areas of everyday life, with plain-language explanations and official sources.</p><div className="hero-actions"><a className="button primary" href="#nyaya">Explore my flagship project</a><a className="button secondary" href={profile.resume} download><Download size={16}/> Resume</a><a className="icon-link" href={profile.github} target="_blank" rel="noreferrer" aria-label="Parth on GitHub"><Github size={21}/></a></div></div>
           <div className="journey-map" aria-label="Journey overview"><div className="map-orbit" aria-hidden="true"/><span className="map-label">THE PATH SO FAR</span><ol><li><a href="#foundation"><span className="map-year">2021–25</span><span className="map-node"/><strong>Engineering foundations</strong></a></li><li><a href="#perspective"><span className="map-year">2025–26</span><span className="map-node"/><strong>A wider perspective</strong></a></li><li className="map-current"><a href="#nyaya"><span className="map-year">NOW</span><span className="map-node"/><strong>Nyaya AI · Flagship</strong></a></li><li><a href="#work"><span className="map-year">MORE</span><span className="map-node"/><strong>Learning by building</strong></a></li></ol><span className="map-footnote">Every chapter adds something.</span></div>
         </div>
         <div className="hero-foot"><span>BITS PILANI ’25 / ELECTRONICS & INSTRUMENTATION</span><span>Open to AI engineering opportunities</span></div>

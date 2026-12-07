@@ -1,6 +1,6 @@
 # Parth Belwal - portfolio
 
-A dark, responsive visual journey built with Next.js 16, React 19, TypeScript, and custom CSS. Nyaya AI is the flagship project directly after the hero, with its consumer-rights problem, retrieval pipeline, design decisions, and current limitations. The journey covers BITS Pilani, UPSC preparation, and supporting projects. Eight skill groups reflect the latest supplied resume.
+A dark, responsive visual journey built with Next.js 16, React 19, TypeScript, and custom CSS. Nyaya AI is the flagship project directly after the hero, with its six-area legal-awareness experience, retrieval pipeline, design decisions, and current limitations. The journey covers BITS Pilani, UPSC preparation, and supporting projects. Eight skill groups reflect the latest supplied resume.
 
 ## Local development
 
@@ -21,6 +21,7 @@ Open http://127.0.0.1:3000. Use `npm.cmd` in Windows PowerShell if script execut
 - `app/components/journey-rail.tsx`: chapter navigation and active chapter tracking.
 - `app/components/portfolio-controls.tsx`: mobile menu and optional chat.
 - `lib/profile.ts`: social, repository, demo, email, and resume links.
+- `lib/project-updates.json`: verified project updates appended to the portfolio assistant's context during PDF synchronization.
 - `app/globals.css`: dark palette, timeline, illustrations, typography, and responsive rules.
 
 Project stories use the supplied resume and public documentation:
@@ -29,11 +30,11 @@ Project stories use the supplied resume and public documentation:
 - [Kanban app](https://github.com/belwalparth/kanban_app)
 - [Fraud analysis](https://github.com/belwalparth/Machine-learning_Credit_fraud_prediction)
 
-The Kanban visual is a labeled workflow sketch. Fraud metrics describe the held-out test results, with limitations explained in the expanded story. Nyaya AI is live and in progress, with public consumer-rights coverage. Its case study distinguishes the public baseline from later local retrieval experiments and links the documented limitations. Skill groups list resume topics without proficiency ratings.
+The Kanban visual is a labeled workflow sketch. Fraud metrics describe the held-out test results, with limitations explained in the expanded story. [Nyaya AI's live site](https://nyaya-ai-brown.vercel.app/), reviewed on 7 December 2026, offers 36 prepared quick answers across Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. The case study distinguishes these prepared explanations from the source-bounded custom assistant, whose topic selector currently offers Automatic and Consumer rights. Earlier retrieval metrics remain labeled as results from the original development set, and later local experiments retain their documented limitations. Skill groups list resume topics without proficiency ratings.
 
 ## Synchronize the PDFs
 
-The default sources are `Profile.pdf` and `Parth_Belwal (3).pdf`:
+The default sources are `Profile.pdf` and `Parth_Belwal_AI.pdf` (the updated resume supplied via Drive on 7 December 2026):
 
 ```sh
 npm run profile:sync

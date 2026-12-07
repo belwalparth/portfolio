@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Parth Belwal — Engineering & Applied AI",
-  description: "Parth Belwal, BITS Pilani graduate building applied AI. Explore Nyaya AI, a consumer-rights RAG assistant, and the evidence, tradeoffs, and thinking behind the build.",
+  description: "Parth Belwal, BITS Pilani graduate building applied AI. Explore Nyaya AI: Indian legal awareness across six areas of life, with official sources and a RAG assistant.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
