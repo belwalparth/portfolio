@@ -1,6 +1,6 @@
 # Parth Belwal - portfolio
 
-A dark, responsive visual journey built with Next.js 16, React 19, TypeScript, and custom CSS. The page follows BITS Pilani, UPSC preparation, current projects, and the upcoming Nyaya AI project. A chapter rail follows the active section. Eight skill groups list 42 skills and technical topics from the supplied resume.
+A dark, responsive visual journey built with Next.js 16, React 19, TypeScript, and custom CSS. Nyaya AI is the flagship project directly after the hero, with its consumer-rights problem, retrieval pipeline, design decisions, and current limitations. The journey covers BITS Pilani, UPSC preparation, and supporting projects. Eight skill groups reflect the latest supplied resume.
 
 ## Local development
 
@@ -16,6 +16,7 @@ Open http://127.0.0.1:3000. Use `npm.cmd` in Windows PowerShell if script execut
 ## Update the content
 
 - `app/page.tsx`: journey, background, research, skill groups, and contact.
+- `app/components/nyaya-project.tsx`: flagship case study, decisions, source links, and experimental limits.
 - `app/components/selected-projects.tsx`: Kanban and fraud-analysis stories.
 - `app/components/journey-rail.tsx`: chapter navigation and active chapter tracking.
 - `app/components/portfolio-controls.tsx`: mobile menu and optional chat.
@@ -24,14 +25,15 @@ Open http://127.0.0.1:3000. Use `npm.cmd` in Windows PowerShell if script execut
 
 Project stories use the supplied resume and public documentation:
 
+- [Nyaya AI](https://github.com/belwalparth/NyayaAI)
 - [Kanban app](https://github.com/belwalparth/kanban_app)
 - [Fraud analysis](https://github.com/belwalparth/Machine-learning_Credit_fraud_prediction)
 
-The Kanban visual is a labeled workflow sketch. Fraud metrics describe the held-out test results, with limitations explained in the expanded story. Nyaya AI is marked Upcoming; its scope and release date are unspecified. Skill groups list resume topics without proficiency ratings.
+The Kanban visual is a labeled workflow sketch. Fraud metrics describe the held-out test results, with limitations explained in the expanded story. Nyaya AI is live and in progress, with public consumer-rights coverage. Its case study distinguishes the public baseline from later local retrieval experiments and links the documented limitations. Skill groups list resume topics without proficiency ratings.
 
 ## Synchronize the PDFs
 
-The default sources are `Profile.pdf` and `Parth_Belwal (2).pdf`:
+The default sources are `Profile.pdf` and `Parth_Belwal (3).pdf`:
 
 ```sh
 npm run profile:sync
@@ -88,7 +90,7 @@ vercel deploy --prod --skip-domain
 vercel promote <deployment-url>
 ```
 
-The container runtime is a Vercel Beta feature. Confirm availability in the selected team. Its container instances are stateless and scale to zero. Chat history stays in the browser, so no database is needed for this portfolio. No deployment has been verified until Vercel reports READY and hosted checks pass.
+The container runtime is a Vercel Beta feature. Confirm availability in the selected team. Its container instances are stateless and scale to zero. Chat history stays in the browser, so no database is needed for this portfolio. A deployment is verified only after Vercel reports READY and hosted checks pass.
 
 ## Background assistant
 

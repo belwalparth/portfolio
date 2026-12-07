@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { RotateCcw, Send, MessageCircle } from 'lucide-react';
 
 type Message = { role: 'user' | 'assistant'; content: string };
-const suggestions = ['Tell me about the Kanban project.', 'What did the fraud analysis find?', 'Tell me about your career journey.'];
+const suggestions = ['What problem does Nyaya AI solve?', 'Tell me about the Kanban project.', 'Tell me about your career journey.'];
 
 export function CareerChat() {
   const [messages, setMessages] = useState<Message[]>([]);

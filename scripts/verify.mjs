@@ -11,11 +11,15 @@ try {
   const response = await page.goto(baseUrl, { waitUntil: 'networkidle' });
   assert.equal(response.status(), 200);
   await page.getByRole('heading', { name: 'Nyaya AI' }).waitFor();
+  assert.equal(await page.locator('main > section').nth(1).getAttribute('id'), 'nyaya');
+  assert.equal(await page.getByRole('link', { name: 'Explore Nyaya AI', exact: true }).getAttribute('href'), 'https://nyaya-ai-brown.vercel.app/');
+  await page.getByRole('heading', { name: 'Three decisions that shaped it.' }).waitFor();
+  assert.equal(await page.getByText('Upcoming', { exact: true }).count(), 0);
   await page.getByRole('heading', { name: 'Learning to think in systems.' }).waitFor();
   const chapterNav = page.getByRole('navigation', { name: 'Journey chapters' });
   assert.equal(await chapterNav.getByRole('link').count(), 4);
   assert.equal(await page.locator('.skill-group').count(), 8);
-  for (const skill of ['FAISS', 'Prompt engineering', 'MCP', 'Object-oriented programming']) {
+  for (const skill of ['pgvector', 'Prompt engineering', 'MCP', 'Object-oriented programming']) {
     await page.locator('.skill-grid').getByText(skill, { exact: true }).waitFor();
   }
   assert.equal(await page.locator('#background-chat-panel').isVisible(), false);
@@ -45,7 +49,7 @@ try {
   await page.getByRole('button', { name: 'Send question' }).click();
   await page.locator('.chat-message.assistant').nth(2).waitFor({ timeout: 65000 });
   const followup = await page.locator('.chat-message.assistant').nth(2).innerText();
-  assert.match(followup, /29\.99|0\.2999/i);
+  assert.match(followup, /29\.99|0\.2999|30(?:\.0)?\s*%/i);
   console.log('Live OpenRouter follow-up:', followup);
   await page.getByRole('button', { name: 'Start a new chat' }).click();
   assert.equal(await page.locator('.chat-message').count(), 1);

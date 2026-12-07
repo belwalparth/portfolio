@@ -7,7 +7,7 @@ import { Menu, X, MessageCircle } from 'lucide-react';
 const CareerChat = dynamic(() => import('./career-chat').then(module => module.CareerChat), {
   loading: () => <p role="status">Loading background chat…</p>,
 });
-const links = [['#journey', 'Journey'], ['#work', 'Work'], ['#skills', 'Skills'], ['#contact', 'Contact']];
+const links = [['#nyaya', 'Nyaya AI'], ['#journey', 'Journey'], ['#work', 'Work'], ['#skills', 'Skills'], ['#contact', 'Contact']];
 
 export function PortfolioHeader() {
   const [open, setOpen] = useState(false);

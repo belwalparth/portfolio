@@ -3,7 +3,7 @@ import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 
 const sources = [
   { file: 'Profile.pdf', destination: 'public/Parth-Belwal-Profile.pdf' },
-  { file: process.argv[2] || 'Parth_Belwal (2).pdf', destination: 'public/Parth-Belwal-Resume.pdf' },
+  { file: process.argv[2] || 'Parth_Belwal (3).pdf', destination: 'public/Parth-Belwal-Resume.pdf' },
 ];
 const extracted = [];
 for (const source of sources) {
@@ -24,7 +24,7 @@ for (const source of sources) {
 }
 await writeFile('lib/career-profile.json', JSON.stringify({
   source: 'LinkedIn profile and resume',
-  text: extracted.map(item => `SOURCE: ${item.source}\n${item.text}\nLinks: ${item.links.join('\n')}`).join('\n\n') + '\n\nPortfolio update: Nyaya AI is an upcoming project. Its scope, features, and release date have not been specified. Do not invent them.',
+  text: extracted.map(item => `SOURCE: ${item.source}\n${item.text}\nLinks: ${item.links.join('\n')}`).join('\n\n') + '\n\nPortfolio update: Nyaya AI is the flagship project, an in-progress Indian consumer-rights legal awareness RAG assistant with a published web interface. Use the latest resume for its implemented approach and safeguards. Do not claim comprehensive legal coverage, independent legal review, or measured user impact.',
 }, null, 2) + '\n');
 for (const source of sources) await copyFile(source.file, source.destination);
 console.log('Synced LinkedIn profile, resume, embedded links, and both downloadable PDFs.');

@@ -3,10 +3,10 @@
 import { useEffect, useState } from 'react';
 
 const chapters = [
+  { id: 'nyaya', label: 'Nyaya AI', date: 'Flagship' },
   { id: 'foundation', label: 'Foundation', date: '2021–25' },
   { id: 'perspective', label: 'Perspective', date: '2025–26' },
   { id: 'work', label: 'The work', date: 'Now' },
-  { id: 'next', label: 'Nyaya AI', date: 'Up next' },
 ];
 
 export function JourneyRail() {

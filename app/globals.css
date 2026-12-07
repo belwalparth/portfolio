@@ -350,6 +350,58 @@ h2 { font-size: clamp(2.6rem, 4.2vw, 3.85rem); margin-top: 25px; }
   .visual-toolbar .visual-label { width: 100%; margin: 0; }
   .research-heading { font-size: .6rem; }
 }
+.flagship { margin-top: 50px; padding: 48px; border: 1px solid #514764; border-radius: 16px; background: radial-gradient(ellipse at 0 0, #30264370, transparent 50%), var(--panel); scroll-margin-top: 30px; }
+.flagship-heading, .flagship-heading .eyebrow { display: flex; align-items: center; gap: 12px; }
+.flagship-heading { justify-content: space-between; flex-wrap: wrap; }
+.flagship-heading .eyebrow { color: var(--accent); }
+.flagship-intro { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; padding-block: 42px; }
+.flagship-name { font-size: .875rem; letter-spacing: .08em; }
+.flagship-intro h2 { font-size: clamp(3rem, 5vw, 4.5rem); margin-top: 15px; }
+.flagship-promise { font-size: clamp(1.6rem, 2.6vw, 2.25rem); color: var(--ink); line-height: 1.3; letter-spacing: -.03em; margin-top: 22px; }
+.flagship-context > p + p { margin-top: 18px; }
+.flagship-context .project-links { margin-top: 26px; }
+.nyaya-problem { border-block: 1px solid #454050; padding-block: 30px; }
+.nyaya-problem h3, .nyaya-section-heading h3, .nyaya-outcome h3 { font-size: 1.7rem; line-height: 1.3; margin-block: 14px; }
+.nyaya-problem p { max-width: 800px; }
+.nyaya-pipeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-block: 30px 45px; }
+.nyaya-pipeline > div { background: #10111680; border: 1px solid #40384e; border-top: 2px solid var(--accent); padding: 22px; border-radius: 6px; }
+.nyaya-pipeline span { color: var(--accent); font-size: .875rem; letter-spacing: .08em; }
+.nyaya-pipeline h3 { font-size: 1.15rem; letter-spacing: -.02em; margin-block: 12px; }
+.nyaya-pipeline p { font-size: 1rem; }
+.nyaya-decision { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; padding-block: 27px; border-bottom: 1px solid var(--line); }
+.nyaya-decision h4 { color: var(--ink); font-size: 1.2rem; font-weight: 500; line-height: 1.4; }
+.decision-question { font-size: 1rem; margin-top: 10px; }
+.decision-reason { margin-top: 14px; padding-left: 15px; border-left: 2px solid #6d6089; color: #c9c0db; }
+.nyaya-outcome { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 38px; }
+.nyaya-outcome .source-link { display: inline-flex; margin-top: 18px; }
+.nyaya-scope { font-size: .875rem; padding-top: 24px; border-top: 1px solid var(--line); margin-top: 32px; }
+.nyaya-evaluation { margin-top: 32px; padding: 25px; border: 1px solid #454050; border-radius: 8px; background: #10111680; }
+.nyaya-evaluation h3 { font-size: 1.6rem; margin-block: 14px; }
+.nyaya-evaluation table { width: 100%; border-collapse: collapse; margin-block: 22px; font-size: 1rem; }
+.nyaya-evaluation caption { text-align: left; font-size: .875rem; color: var(--muted); padding-bottom: 10px; }
+.nyaya-evaluation th, .nyaya-evaluation td { padding: 12px 8px; text-align: right; border-bottom: 1px solid var(--line); font-weight: 400; }
+.nyaya-evaluation th:first-child { text-align: left; }
+.nyaya-evaluation thead { color: var(--muted); }
+.evaluation-note { font-size: .875rem; margin-bottom: 18px; }
+.journey-map li:last-child .map-node { border: 0; background: #777384; }
+@media (max-width: 900px) {
+  .flagship { padding: 30px; }
+  .flagship-intro { gap: 28px; }
+  .nyaya-pipeline { grid-template-columns: 1fr; gap: 12px; }
+  .nyaya-pipeline > div { padding: 20px; }
+}
+@media (max-width: 600px) {
+  .flagship { padding: 24px 18px; margin-top: 30px; }
+  .flagship-intro, .nyaya-decision, .nyaya-outcome { grid-template-columns: 1fr; gap: 20px; }
+  .flagship-intro { padding-block: 30px; }
+  .flagship-name { font-size: .875rem; overflow-wrap: anywhere; }
+  .nyaya-evaluation { padding: 18px 12px; }
+  .nyaya-evaluation th, .nyaya-evaluation td { padding-inline: 4px; font-size: .875rem; }
+  .flagship-heading .eyebrow { font-size: .75rem; }
+  .nyaya-problem h3 br { display: none; }
+  .nyaya-outcome { gap: 30px; }
+  .flagship .project-links { align-items: start; flex-direction: column; gap: 18px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
